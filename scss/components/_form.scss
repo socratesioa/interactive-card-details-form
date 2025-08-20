@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+@use '../base/typography' as typo;
+
+label, legend {
+    @include text-preset(typo.$text-preset-5);
+    text-transform: uppercase;
+    color: $clr-body-dark;
+}
+
+input {
+    width: 100%;
+    border: 1px solid $clr-input-border-default;
+    border-radius: 8px;
+    padding: 8px 16px;
+    height: 45px;
+    color: $clr-body-dark;
+    @include text-preset(typo.$text-preset-3);
+    outline: none;
+}
+
+input::placeholder {
+    color: $clr-placeholder;
+}
+
+input:focus {
+  border: 1px solid $clr-input-border-focus;
+}
+
+legend {
+    margin-bottom: 8px;
+}
+
+fieldset {
+    border: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+fieldset .error-message {
+    grid-column: 1 / -1;
+}
+
+.error-message {
+    color: $clr-error;
+    @include text-preset(typo.$text-preset-6);
+}
+
+.input-error {
+    border: 1px solid $clr-error;
+}

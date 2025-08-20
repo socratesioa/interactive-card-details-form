@@ -1,0 +1,135 @@
+@use '../abstracts' as *;
+@use '../base/typography' as typo;
+
+#card-showcase {
+    height: 240px;
+    background-image: url("../images/bg-main-mobile.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    margin-bottom: 91px;
+    @include respond(small, min) {
+        height: 340px;
+        margin-bottom: 145px;
+    }
+    @include respond(xl, min) {
+        background-image: url("../images/bg-main-desktop.png");
+        height: 900px;
+        margin-bottom: 0;
+        background-size: 483px 100%;
+        background-position: left;
+    }
+}
+
+.credit-card-wrapper {
+    max-width: 342px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    @include respond(small, min) {
+        max-width: 543px;
+    }
+    @include respond(xl, min) {
+        width: 541px;
+        left: unset;
+        top: unset;
+        transform: unset;
+        position: static;
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 32px;
+        margin-top: 189px;
+        margin-left: 164px;
+    }
+}
+
+.card-back-wrapper {
+    width: 286px;
+    height: 157px;
+    position: absolute;
+    top: 32px;
+    right: 0;
+    z-index: 1;
+    @include respond(small, min) {
+        width: 447px;
+        height: 245px;
+    }
+    @include respond(xl, min) {
+        position: relative;
+        top: unset;
+        right: unset;
+        align-self: end;
+    }
+}
+
+.card-front-wrapper {
+    width: 286px;
+    height: 157px;
+    position: absolute;
+    top: 120px;
+    left: 0;
+    z-index: 2;
+    @include respond(small, min) {
+        width: 447px;
+        height: 245px;
+        top: 171px;
+    }
+    @include respond(xl, min) {
+        position: relative;
+        top: unset;
+        left: unset;
+        align-self: start;
+    }
+}
+
+.front-details {
+    display: grid;
+    gap: 16px;
+    position: absolute;
+    z-index: 10;
+    top: 88px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    @include respond(small, min) {
+        gap: 24px;
+        top: 139px;
+    }
+}
+
+.details-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+#displayNumber {
+    @include text-preset(typo.$text-preset-2);
+    color: $clr-white;
+    @include respond(small, min) {
+        @include text-preset(typo.$text-preset-1);
+    }
+}
+
+#displayCvc,
+#displayName,
+#displayExp {
+    @include text-preset(typo.$text-preset-7);
+    color: $clr-white;
+    text-transform: uppercase;
+    @include respond(small, min) {
+        @include text-preset(typo.$text-preset-4);
+    }
+}
+
+#displayCvc {
+    position: absolute;
+    top: 73px;
+    right: 43.5px;
+    @include respond(small, min) {
+        top: 112px;
+        right: 59px;
+    }
+}

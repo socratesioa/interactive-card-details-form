@@ -1,0 +1,43 @@
+@use '../abstracts' as *;
+@use '../base/typography' as typo;
+
+#card-form {
+    position: relative;
+}
+
+form {
+    padding: 0 24px;
+    display: grid;
+    gap: 24px;
+    max-width: 383px;
+    margin: 0 auto;
+    margin-bottom: 44px;
+    @include respond(small, min) {
+        padding: 0;
+        margin-bottom: 70px;
+    }
+    @include respond(xl, min) {
+        margin: 0;
+    }
+}
+
+form button {
+    @include respond(small, min) {
+        margin-top: 16px;
+    }
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 8px;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 168px auto;
+    gap: 24px;
+    align-items: start;
+}
+

@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+#thank-you {
+    padding: 0 24px;
+    max-width: 381px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 91px;
+    margin-bottom: 85px;
+    display: none;
+    text-align: center;
+    gap: 32px;
+    @include respond(small, min) {
+        margin-top: 175px;
+        margin-bottom: 97px;
+    }
+    @include respond(xl, min) {
+        padding: 0;
+        margin: 0;
+        grid-column: 2;
+        grid-row: 1;
+    }
+}
+
+.thank-you-text {
+    display: grid;
+    gap: 16px;
+}
+
+#continueBtn {
+    margin-top: 32px;
+}

@@ -1,0 +1,23 @@
+// COLOR PALETTE
+$white: #ffffff;
+$black: #000000;
+$grey950: #2F2F2F;
+$grey400: #ADB5BE;
+$grey200: #DFDEE0;
+$purple950: #21092F;
+$purple500: #D53AFF;
+$orange400: #FF834A;
+$blue400: #47A2FF;
+$red400: #FF5050;
+$placeholder: hsla(278, 68%, 11%, 0.25);
+$purple700: hsla(278, 68%, 11%, 0.50);
+
+
+// SEMANTIC VALUES
+$clr-white: $white;
+$clr-body-dark: $purple950;
+$clr-error: $red400;
+$clr-placeholder: $placeholder;
+$clr-input-border-default: $grey200;
+$clr-input-border-focus: $purple700;
+$clr-body-light: $grey400;

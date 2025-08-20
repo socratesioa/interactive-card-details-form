@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Interactive card details form</title>
+  </head>
+  <body>
+    <div class="site-wrapper">
+      <main>
+        <section
+          id="card-showcase"
+          role="region"
+          aria-labelledby="card-showcase-heading"
+        >
+          <h2 id="card-showcase-heading" class="visually-hidden">
+            Credit Card Preview
+          </h2>
+          <div class="credit-card-wrapper">
+            <div class="card-back-wrapper">
+              <img
+                src="./images/bg-card-back.png"
+                class="cc-image"
+                alt="Back of the Credit Card"
+              />
+              <span id="displayCvc">000</span>
+            </div>
+            <div class="card-front-wrapper">
+              <img
+                src="./images/bg-card-front.png"
+                class="cc-image"
+                alt="Front of
+          the Credit Card"
+              />
+              <img
+                src="./images/card-logo.svg"
+                class="cc-logo"
+                alt=""
+                aria-hidden="true"
+              />
+              <div class="front-details">
+                <span id="displayNumber">0000 0000 0000 0000</span>
+                <div class="details-row">
+                  <span id="displayName">Jane Appleseed</span>
+                  <span id="displayExp">00/00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="card-form"
+          role="region"
+          aria-labelledby="card-form-heading"
+        >
+          <h1 id="card-form-heading" class="visually-hidden" tabindex="-1">
+            Card Form
+          </h1>
+          <form id="form" novalidate>
+            <div class="input-group">
+              <label id="nameLabel" for="name">Cardholder Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g. Jane Appleseed"
+                autocomplete="cc-name"
+                aria-describedby="nameError"
+                required
+              />
+              <span
+                class="error-message"
+                id="nameError"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="input-group">
+              <label id="numberLabel" for="number">Card Number</label>
+              <input
+                type="text"
+                id="number"
+                name="number"
+                placeholder="e.g. 1234 5678 9123 0000"
+                autocomplete="cc-number"
+                inputmode="numeric"
+                aria-describedby="numberError"
+                maxlength="19"
+                pattern="\d{16}"
+                required
+              />
+              <span
+                class="error-message"
+                id="numberError"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="input-row">
+              <fieldset id="exp-date-group">
+                <legend>Exp. Date (MM/YY)</legend>
+                <div class="input-group">
+                  <label id="monthLabel" for="month" class="visually-hidden"
+                    >Expiration Month</label
+                  >
+                  <input
+                    type="text"
+                    id="month"
+                    name="month"
+                    placeholder="MM"
+                    autocomplete="cc-exp-month"
+                    inputmode="numeric"
+                    aria-describedby="expError"
+                    maxlength="2"
+                    pattern="0[1-9]|1[0-2]"
+                    required
+                  />
+                </div>
+                <div class="input-group">
+                  <label id="yearLabel" for="year" class="visually-hidden"
+                    >Expiration Year</label
+                  >
+                  <input
+                    type="text"
+                    id="year"
+                    name="year"
+                    placeholder="YY"
+                    autocomplete="cc-exp-year"
+                    inputmode="numeric"
+                    aria-describedby="expError"
+                    maxlength="2"
+                    pattern="\d{2}"
+                    required
+                  />
+                </div>
+                <span
+                  class="error-message"
+                  id="expError"
+                  aria-live="polite"
+                ></span>
+              </fieldset>
+              <div class="input-group">
+                <label id="cvcLabel" for="cvc">CVC</label>
+                <input
+                  type="text"
+                  id="cvc"
+                  name="cvc"
+                  placeholder="e.g. 123"
+                  autocomplete="cc-csc"
+                  inputmode="numeric"
+                  aria-describedby="cvcError"
+                  maxlength="3"
+                  pattern="\d{3}"
+                  required
+                />
+                <span
+                  class="error-message"
+                  id="cvcError"
+                  aria-live="polite"
+                ></span>
+              </div>
+            </div>
+            <button type="submit" id="confirm">Confirm</button>
+          </form>
+        </section>
+        <section
+          id="thank-you"
+          hidden
+          aria-live="polite"
+          aria-labelledby="thank-you-heading"
+        >
+          <img
+            src="./images/icon-complete.svg"
+            class="complete"
+            width="80"
+            height="80"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="thank-you-text">
+            <h2 id="thank-you-heading" tabindex="-1">Thank you!</h2>
+            <p>We've added your card details</p>
+            <button type="button" id="continueBtn">Continue</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./validation.js"></script>
+  </body>
+</html>

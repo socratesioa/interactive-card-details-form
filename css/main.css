@@ -1,0 +1,428 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+body {
+  color: hsla(278, 68%, 11%, 0.25);
+}
+
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 3.5px;
+  color: #21092F;
+  text-transform: uppercase;
+}
+
+p {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.site-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+input[type=number] {
+  -moz-appearance: textfield; /* Firefox */
+  -webkit-appearance: none; /* Safari/Chrome */
+  appearance: textfield; /* Standard */
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+button {
+  background-color: #21092F;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+  border-radius: 8px;
+  width: 100%;
+  height: 53px;
+}
+
+label, legend {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #21092F;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #DFDEE0;
+  border-radius: 8px;
+  padding: 8px 16px;
+  height: 45px;
+  color: #21092F;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+  outline: none;
+}
+
+input::placeholder {
+  color: hsla(278, 68%, 11%, 0.25);
+}
+
+input:focus {
+  border: 1px solid hsla(278, 68%, 11%, 0.5);
+}
+
+legend {
+  margin-bottom: 8px;
+}
+
+fieldset {
+  border: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+fieldset .error-message {
+  grid-column: 1/-1;
+}
+
+.error-message {
+  color: #FF5050;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.input-error {
+  border: 1px solid #FF5050;
+}
+
+.cc-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cc-logo {
+  display: block;
+  max-width: 52px;
+  height: auto;
+  position: absolute;
+  z-index: 3;
+  top: 18px;
+  left: 20px;
+}
+@media (min-width: 600px) {
+  .cc-logo {
+    max-width: 84px;
+    top: 28px;
+    left: 32px;
+  }
+}
+
+.complete {
+  margin: 0 auto;
+  display: block;
+}
+
+#card-form {
+  position: relative;
+}
+
+form {
+  padding: 0 24px;
+  display: grid;
+  gap: 24px;
+  max-width: 383px;
+  margin: 0 auto;
+  margin-bottom: 44px;
+}
+@media (min-width: 600px) {
+  form {
+    padding: 0;
+    margin-bottom: 70px;
+  }
+}
+@media (min-width: 1280px) {
+  form {
+    margin: 0;
+  }
+}
+
+@media (min-width: 600px) {
+  form button {
+    margin-top: 16px;
+  }
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 8px;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: 168px auto;
+  gap: 24px;
+  align-items: start;
+}
+
+#card-showcase {
+  height: 240px;
+  background-image: url("../images/bg-main-mobile.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  margin-bottom: 91px;
+}
+@media (min-width: 600px) {
+  #card-showcase {
+    height: 340px;
+    margin-bottom: 145px;
+  }
+}
+@media (min-width: 1280px) {
+  #card-showcase {
+    background-image: url("../images/bg-main-desktop.png");
+    height: 900px;
+    margin-bottom: 0;
+    background-size: 483px 100%;
+    background-position: left;
+  }
+}
+
+.credit-card-wrapper {
+  max-width: 342px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+@media (min-width: 600px) {
+  .credit-card-wrapper {
+    max-width: 543px;
+  }
+}
+@media (min-width: 1280px) {
+  .credit-card-wrapper {
+    width: 541px;
+    left: unset;
+    top: unset;
+    transform: unset;
+    position: static;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 32px;
+    margin-top: 189px;
+    margin-left: 164px;
+  }
+}
+
+.card-back-wrapper {
+  width: 286px;
+  height: 157px;
+  position: absolute;
+  top: 32px;
+  right: 0;
+  z-index: 1;
+}
+@media (min-width: 600px) {
+  .card-back-wrapper {
+    width: 447px;
+    height: 245px;
+  }
+}
+@media (min-width: 1280px) {
+  .card-back-wrapper {
+    position: relative;
+    top: unset;
+    right: unset;
+    align-self: end;
+  }
+}
+
+.card-front-wrapper {
+  width: 286px;
+  height: 157px;
+  position: absolute;
+  top: 120px;
+  left: 0;
+  z-index: 2;
+}
+@media (min-width: 600px) {
+  .card-front-wrapper {
+    width: 447px;
+    height: 245px;
+    top: 171px;
+  }
+}
+@media (min-width: 1280px) {
+  .card-front-wrapper {
+    position: relative;
+    top: unset;
+    left: unset;
+    align-self: start;
+  }
+}
+
+.front-details {
+  display: grid;
+  gap: 16px;
+  position: absolute;
+  z-index: 10;
+  top: 88px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+}
+@media (min-width: 600px) {
+  .front-details {
+    gap: 24px;
+    top: 139px;
+  }
+}
+
+.details-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+#displayNumber {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  color: #ffffff;
+}
+@media (min-width: 600px) {
+  #displayNumber {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 28px;
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: 3.5px;
+  }
+}
+
+#displayCvc,
+#displayName,
+#displayExp {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 9px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: 1.25px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+@media (min-width: 600px) {
+  #displayCvc,
+  #displayName,
+  #displayExp {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 14px;
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: 2px;
+  }
+}
+
+#displayCvc {
+  position: absolute;
+  top: 73px;
+  right: 43.5px;
+}
+@media (min-width: 600px) {
+  #displayCvc {
+    top: 112px;
+    right: 59px;
+  }
+}
+
+@media (min-width: 1280px) {
+  main {
+    display: grid;
+    grid-template-columns: 832px auto;
+    align-items: center;
+    height: 100%;
+  }
+}
+
+#thank-you {
+  padding: 0 24px;
+  max-width: 381px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 91px;
+  margin-bottom: 85px;
+  display: none;
+  text-align: center;
+  gap: 32px;
+}
+@media (min-width: 600px) {
+  #thank-you {
+    margin-top: 175px;
+    margin-bottom: 97px;
+  }
+}
+@media (min-width: 1280px) {
+  #thank-you {
+    padding: 0;
+    margin: 0;
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+.thank-you-text {
+  display: grid;
+  gap: 16px;
+}
+
+#continueBtn {
+  margin-top: 32px;
+}
+
+/*# sourceMappingURL=main.css.map */

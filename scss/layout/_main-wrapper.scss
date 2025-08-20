@@ -1,0 +1,10 @@
+@use '../abstracts' as *;
+
+main {
+    @include respond(xl, min) {
+        display: grid;
+        grid-template-columns: 832px auto;
+        align-items: center;
+        height: 100%;
+    }
+}
